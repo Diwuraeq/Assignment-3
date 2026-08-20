@@ -1,17 +1,82 @@
-var number = Math.floor(Math.random() * 10) + 1;
-var time = 10;
-function checkGuess() {
-    var guess = document.getElementById("guess").value;
+function add() {
+    var a = Number(document.getElementById("first").value);
+    var b = Number(document.getElementById("second").value);
 
-    if (guess == number) {
-        document.getElementById("result").innerHTML = "You got it!";
-    }
-    else if (guess < number) {document.getElementById("result").innerHTML = "Too low!";}
-    else {document.getElementById("result").innerHTML = "Too high!";}
+    document.getElementById("result").innerHTML = a + b;
 }
-var timer = setInterval(function() {
-    time = time - 1;document.getElementById("time").innerHTML = time;
-    if (time == 0) {
-        clearInterval(timer);document.getElementById("result").innerHTML =
-        "Time is up! The number was " + number;}
-}, 1000);
+function sub() {
+    var a = Number(document.getElementById("first").value);
+    var b = Number(document.getElementById("second").value);
+
+    document.getElementById("result").innerHTML = a - b;
+}
+function mul() {
+    var a = Number(document.getElementById("first").value);
+    var b = Number(document.getElementById("second").value);
+
+    document.getElementById("result").innerHTML = a * b;
+}
+function div() {
+    var a = Number(document.getElementById("first").value);
+    var b = Number(document.getElementById("second").value);
+
+    if (b == 0) {
+        document.getElementById("result").innerHTML = "Cannot divide by zero";
+    } else {
+        document.getElementById("result").innerHTML = a / b;
+    }
+}
+function checkGreater() {
+    var a = Number(document.getElementById("num1").value);
+    var b = Number(document.getElementById("num2").value);
+    if (a > b) {
+        document.getElementById("answer").innerHTML = "First number is greater";
+    } else {
+        document.getElementById("answer").innerHTML = "First number is not greater";
+    }}
+function checkLess() {
+    var a = Number(document.getElementById("num1").value);
+    var b = Number(document.getElementById("num2").value);
+
+    if (a < b) {
+        document.getElementById("answer").innerHTML = "First number is less";
+    } else {
+        document.getElementById("answer").innerHTML = "First number is not less";
+    }}
+function checkGreaterEqual() {
+    var a = Number(document.getElementById("num1").value);
+    var b = Number(document.getElementById("num2").value);
+    if (a >= b) {
+        document.getElementById("answer").innerHTML = "First number is greater or equal";
+    } else {
+        document.getElementById("answer").innerHTML = "First number is less";
+    }
+}
+function checkLessEqual() {
+    var a = Number(document.getElementById("num1").value);
+    var b = Number(document.getElementById("num2").value);
+    if (a <= b) {
+        document.getElementById("answer").innerHTML = "First number is less or equal";
+    } else {
+        document.getElementById("answer").innerHTML = "First number is greater";
+    }
+}
+function checkEqual() {
+    var a = Number(document.getElementById("num1").value);
+    var b = Number(document.getElementById("num2").value);
+    
+    if (a == b) {
+        document.getElementById("answer").innerHTML = "The numbers are equal";
+    } else {
+        document.getElementById("answer").innerHTML = "The numbers are not equal";
+    }}
+function checkNotEqual() {
+    var a = Number(document.getElementById("num1").value);
+    var b = Number(document.getElementById("num2").value);
+
+    if (a != b) {
+        document.getElementById("answer").innerHTML = "The numbers are not equal";
+    } else {
+        document.getElementById("answer").innerHTML = "The numbers are equal";
+    }
+}

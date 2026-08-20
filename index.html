@@ -1,16 +1,33 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Guessing Game</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Assignment</title>
 </head>
 <body>
-    <h1>Guess the Number</h1>
-    <p>Guess a number between 1 and 10</p>
-    <input type="number" id="guess">
-    <button onclick="checkGuess()">Guess</button>
-<p id="result"></p>
-<p>Time: <span id="time">10</span></p>
+<h3>Arithmetic Operators</h3>
+    <input type="number" id="first" placeholder="Enter first number">
+    <input type="number" id="second" placeholder="Enter second number">
+
+    <br><br>
+    <button onclick="add()">Add</button>
+    <button onclick="sub()">Subtract</button>
+    <button onclick="mul()">Multiply</button>
+    <button onclick="div()">Divide</button>
+    <p id="result">Answer</p>
+
+    <h3>Comparison Operators</h3>
+    <input type="number" id="num1" placeholder="Enter number">
+    <input type="number" id="num2" placeholder="Enter number">
+
+    <br><br>
+
+    <button onclick="checkGreater()">Greater than</button>
+    <button onclick="checkLess()">Less than</button>
+    <button onclick="checkGreaterEqual()">Greater or equal</button>
+    <button onclick="checkLessEqual()">Less or equal</button>
+    <button onclick="checkEqual()">Equal</button>
+    <button onclick="checkNotEqual()">Not equal</button>
+    <p id="answer">Answer will show here</p>
 <script src="script.js"></script>
 </body>
 </html>
